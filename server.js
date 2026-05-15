@@ -161,7 +161,24 @@ app.post("/chat", async (req, res) => {
   "who are you",
   "what is your name",
   "your name",
-  "tell me about yourself"
+  "tell me about yourself",
+  "hey",
+  "hi",
+  "hello",
+  "how are you",
+  "what's up",
+  "whats up",
+  "good morning",
+  "good evening",
+  "good afternoon",
+  "thanks",
+  "thank you",
+  "okay",
+  "ok",
+  "cool",
+  "great",
+  "help",
+  "what can you do"
 ];
 
 const isIdentity = identityQuestions.some(q =>
